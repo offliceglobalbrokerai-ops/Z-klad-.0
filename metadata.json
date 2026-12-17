@@ -1,0 +1,6 @@
+{
+  "name": "GLOBAL BROKER AI – WORLD CORE X",
+  "description": "Foundation 1.0 modular global business intelligence, entity registry, knowledge graph, opportunity engine, human approval workflow, and verifiable audit log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
